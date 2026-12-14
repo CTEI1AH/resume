@@ -1,18 +1,21 @@
 <!DOCTYPE html>
+<!-- ПАМЯТКА: меняйте текст между HTML-тегами, сохраняя теги и атрибуты class/id. Комментарии на сайте не видны. p — абзац, h1/h2/h3 — заголовок, li — пункт списка. &nbsp; — неразрывный пробел; символ & записывайте как &amp;, знак «меньше» — как &lt;. Это рабочая копия: главная страница сайта — index.html, изменения здесь автоматически на неё не переносятся. -->
 <html lang="ru" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Степан Залеский — RPA-разработчик, автоматизация и ИИ</title>
-<meta name="description" content="Степан Залеский — программист и RPA-разработчик. Автоматизация бизнес-процессов и внедрение ИИ: PIX, C#, Python, SQL. 15+ проектов в проде, интеграции с 1С:ERP, SAP ERP, WSSDocs, Диадок.">
+<!-- ЗАГОЛОВОК ВКЛАДКИ. Ниже в meta description и author меняйте значения content: описание для поисковиков и автора. -->
+<title>Степан Залеский — RPA-разработчик, AI-автоматизация</title>
+<meta name="description" content="Степан Залеский — RPA-разработчик. AI-автоматизация: PIX, AI, C#, Python, SQL. 15+ проектов в проде, интеграции с 1С:ERP, SAP ERP, WSSDocs, Диадок.">
 <meta name="author" content="Степан Залеский">
 <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ctei1ah.github.io/resume/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
+<!-- ПРЕВЬЮ ССЫЛКИ: обновите content у og:title, og:description, og:site_name при изменении позиционирования. Изображение превью задано в og:image и twitter:image (assets/og.png). -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Степан Залеский — RPA-разработчик, автоматизация и ИИ">
+<meta property="og:title" content="Степан Залеский — RPA-разработчик. AI-автоматизация">
 <meta property="og:description" content="Автоматизация бизнес-процессов и внедрение ИИ: PIX, C#, Python, SQL, RPA. 15+ проектов в проде — логистика, фармацевтика, АПК, текстиль, упаковка, ресейл, производство.">
 <meta property="og:image" content="https://ctei1ah.github.io/resume/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -27,6 +30,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.classList.add('js');</script>
 
+<!-- ДАННЫЕ ДЛЯ ПОИСКОВИКОВ: синхронизируйте с резюме name (имя), jobTitle (должность), email/telephone, address (город), sameAs (соцсети), knowsAbout (навыки), alumniOf (вуз), worksFor (компания). Внутри JSON ниже комментарии недопустимы: сохраняйте двойные кавычки и запятые, без запятой после последнего элемента. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,12 +53,14 @@
 
 <header class="topbar" id="topbar">
   <div class="topbar__inner">
-    <a class="brand" href="#top">
-      <span class="brand__mark">СЗ</span>
+    <!-- ВЕРХНЯЯ ПАНЕЛЬ: инициалы и имя. Инициалы также повторяются в карточке первого экрана и в assets/favicon.svg. -->
+<a class="brand" href="#top">
+      <span class="brand__mark">ZL</span>
       <span class="brand__text">Степан Залеский</span>
     </a>
 
-    <nav class="nav" aria-label="Разделы">
+    <!-- МЕНЮ: можно менять подписи ссылок. Сохраняйте href с # — они связаны с id разделов. -->
+<nav class="nav" aria-label="Разделы">
       <a href="#about">О себе</a>
       <a href="#experience">Опыт</a>
       <a href="#projects">Проекты</a>
@@ -82,15 +88,17 @@
   <section class="hero" id="top">
     <div class="wrap hero__grid">
       <div class="hero__main">
-        <p class="status reveal"><span class="status__dot"></span>Открыт к предложениям</p>
+        <!-- ПЕРВЫЙ ЭКРАН: статус поиска работы, имя, профессиональная роль и краткое описание в следующих строках. Обновите также повторы в заголовках и данных для поисковиков выше. -->
+<p class="status reveal"><span class="status__dot"></span>Открыт к предложениям</p>
         <h1 class="hero__name reveal">Степан&nbsp;Залеский</h1>
-        <p class="hero__role reveal">Программист · RPA-разработчик · Автоматизация и ИИ</p>
+        <p class="hero__role reveal">RPA-разработчик · AI-автоматизация · Программист</p>
         <p class="hero__lead reveal">
           Внедряю AI и RPA. Автоматизация бизнес-процессов любой сложности.
-          Довожу проекты от прототипа до продуктивной эксплуатации.
+          Веду проекты от прототипа до продуктивной эксплуатации.
         </p>
 
-        <ul class="hero__contacts reveal">
+        <!-- КОНТАКТЫ: город, почта, телефон, Telegram. Меняйте одновременно видимый текст и href (mailto:, tel:, https://t.me/...). Те же контакты повторяются внизу страницы и в JSON выше. -->
+<ul class="hero__contacts reveal">
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             Москва, Россия
@@ -115,7 +123,8 @@
           </li>
         </ul>
 
-        <div class="hero__actions reveal">
+        <!-- КНОПКИ СВЯЗИ: подписи и href. У почтовой ссылки ?subject= задаёт тему письма: можно удалить этот параметр целиком или заменить тему в URL-кодировке. -->
+<div class="hero__actions reveal">
           <a class="btn btn--primary" href="https://t.me/Mazzetr" target="_blank" rel="noopener">
             Написать в Telegram
           </a>
@@ -126,50 +135,53 @@
         </div>
       </div>
 
-      <aside class="hero__card reveal" aria-label="Кратко">
+      <!-- КРАТКИЕ ФАКТЫ: инициалы; dt — подпись поля, dd — значение. Здесь меняются стаж, количество проектов, отрасли и основной стек. -->
+<aside class="hero__card reveal" aria-label="Кратко">
         <div class="portrait" aria-hidden="true">СЗ</div>
         <dl class="facts">
           <div><dt>Опыт</dt><dd>2+ года в RPA</dd></div>
           <div><dt>Проекты</dt><dd>15+ в продуктиве</dd></div>
           <div><dt>Отрасли</dt><dd>транспортная логистика, фармацевтика, АПК, текстиль, упаковка, ресейл, производство</dd></div>
-          <div><dt>Основной стек</dt><dd>AI · C# · Python · SQL · PIX · RPA</dd></div>
+          <div><dt>Основной стек</dt><dd>AI · RPA · PIX · C# · Python · SQL</dd></div>
         </dl>
       </aside>
     </div>
   </section>
 
-  <!-- ABOUT -->
+  <!-- О СЕБЕ: название раздела, главный заголовок и четыре абзаца рассказа о себе. В strong выделены ключевые слова — заменяйте текст внутри, сохраняя теги. -->
+<!-- ABOUT -->
   <section class="section" id="about">
     <div class="wrap">
       <header class="section__head reveal">
         <span class="eyebrow"><span class="eyebrow__num">01 — </span>О себе</span>
-        <h2>Автоматизация, которая доходит до продакшена</h2>
+        <h2>Работать головой, а не 8 часов</h2>
       </header>
 
       <div class="about">
         <div class="about__text reveal">
           <p>
-            С октября 2024 года работаю в «Первом БИТ»: проекты в транспортной логистике,
-            фармацевтике, АПК, текстильной промышленности, производстве упаковки, ресейле
-            и на производстве доведены до продуктивной эксплуатации.
+            С октября 2024 года разработчик в «Первый БИТ». Команда RPA.
           </p>
           <p>
-            Разрабатываю роботов и сценарии на <strong>PIX</strong> и <strong>Python</strong> — от прототипа
-            до продуктивного запуска. Интегрирую решения с 1С:ERP, SAP ERP, WSSDocs,
-            «Контур.Диадок», e-mail и сетевыми хранилищами, работаю с REST API.
+            Разрабатываю роботов и сценарии на <strong>PIX</strong> и <strong>Python</strong>
+            — от прототипа до продуктивного запуска.
+            Интегрирую решения с 1С:ERP, SAP ERP, WSSDocs, «Контур.Диадок»,
+            e-mail и сетевые хранилища, работа с REST API.
           </p>
           <p>
             Отвечаю за полный цикл: анализ процесса, техническое задание, разработка, тестирование,
-            документация, запуск и сопровождение. Участвую в пресейлах, демонстрациях заказчикам
-            и продуктивных запусках.
+            документация, запуск и сопровождение.
+            Участвую в пресейлах, демонстрациях заказчикам и продуктивных запусках.
           </p>
           <p>
-            На сайте — выборка проектов. Помимо рабочих внедрений у меня много pet-проектов
-            и пилотов: о каждом готов рассказать подробнее на собеседовании.
+            На сайте — выборка проектов.
+            Помимо рабочих внедрений есть много pet-проектов
+            и пилотов: о каждом готов рассказать подробнее на <strong>собеседовании</strong>.
           </p>
         </div>
 
-        <ul class="approach reveal">
+        <!-- СИЛЬНЫЕ СТОРОНЫ: три пункта li. В каждом h3 — название, p — пояснение; 01–03 — номера. -->
+<ul class="approach reveal">
           <li>
             <span class="approach__ico" aria-hidden="true">01</span>
             <div>
@@ -196,23 +208,26 @@
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
+  <!-- ОПЫТ: ниже заголовки раздела, период работы, город, должность, компания, обязанности и стек. -->
+<!-- EXPERIENCE -->
   <section class="section section--alt" id="experience">
     <div class="wrap">
       <header class="section__head reveal">
         <span class="eyebrow"><span class="eyebrow__num">02 — </span>Опыт</span>
-        <h2>Где и что делаю</h2>
+        <h2>Где и что сделал</h2>
       </header>
 
-      <article class="job reveal">
+      <!-- МЕСТО РАБОТЫ: для добавления ещё одного скопируйте весь article.job до его закрывающего /article. -->
+<article class="job reveal">
         <div class="job__side">
           <p class="job__period">2024 — сейчас</p>
           <p class="job__place">Москва</p>
         </div>
         <div class="job__body">
-          <h3>Программист · RPA-разработчик</h3>
+          <h3>RPA-разработчик</h3>
           <p class="job__company">Первый БИТ <span>(ООО «Ускорение Бизнеса»)</span></p>
-          <ul class="bullets">
+          <!-- ОБЯЗАННОСТИ И ДОСТИЖЕНИЯ: каждый li — отдельный пункт. В следующем списке chips каждый li — технология; пункты можно добавлять и удалять. -->
+<ul class="bullets">
             <li>Разрабатываю роботов и сценарии автоматизации на PIX и Python — от прототипа до продуктивного запуска.</li>
             <li>Интегрирую решения с 1С:ERP, SAP ERP, WSSDocs, «Контур.Диадок», e-mail и сетевыми хранилищами, работаю с REST API.</li>
             <li>Тестирую, отлаживаю и сопровождаю решения: журналирование, обработка ошибок, уведомления ответственных.</li>
@@ -220,23 +235,26 @@
             <li>Участвую в пресейлах, демонстрациях заказчикам и продуктивных запусках.</li>
           </ul>
           <ul class="chips chips--sm">
-            <li>PIX</li><li>Python</li><li>C#</li><li>SQL</li><li>1С:ERP</li><li>SAP ERP</li><li>REST API</li><li>Git</li>
+            <li>PIX</li><li>RPA</li><li>C#</li>
           </ul>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- PROJECTS -->
+  <!-- ПРОЕКТЫ: заголовок и вводное предложение, далее карточки кейсов. -->
+<!-- PROJECTS -->
   <section class="section" id="projects">
     <div class="wrap">
       <header class="section__head reveal">
         <span class="eyebrow"><span class="eyebrow__num">03 — </span>Проекты</span>
-        <h2>Что уже работает в проде</h2>
+        <h2>Что уже работает</h2>
         <p class="section__lead">Примеры из реальных кейсов разной направленности.</p>
       </header>
 
-      <div class="projects">
+      <!-- КАРТОЧКИ ПРОЕКТОВ: каждый article — отдельный кейс. card__tag — отрасль и год, card__badge — метка, h3 — название, p — описание задачи и результата, li в chips — технологии. Для добавления или удаления кейса копируйте или удаляйте целый article вместе с закрывающим /article. -->
+<div class="projects">
+        <!-- ПРОЕКТ: Распознавание объектов расчёта в 1С:ERP. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card card--wide reveal">
           <div class="card__top">
             <span class="card__tag">Упаковка · 2026</span>
@@ -245,11 +263,15 @@
           <h3>Распознавание объектов расчёта в 1С:ERP</h3>
           <p>
             Робот обрабатывает «Безналичные платежи»: распознаёт объекты расчёта и привязывает их
-            к поступлениям. Формирует отчёт, ведёт журнал и уведомляет ответственных.
+            к поступлениям. Формирует отчёт, ведёт журнал.
           </p>
-          <ul class="chips chips--sm"><li>PIX</li><li>1С:ERP</li><li>Python</li><li>SQL</li></ul>
+          <p>
+            Полностью автоматизирована сверка поступлений.
+          </p>
+          <ul class="chips chips--sm"><li>PIX</li><li>1С:ERP</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: Контроль обзора качества продукции. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card reveal">
           <div class="card__top">
             <span class="card__tag">Фармацевтика · 2026</span>
@@ -257,24 +279,32 @@
           </div>
           <h3>Контроль обзора качества продукции</h3>
           <p>
-            Автоматизировал проверки ОКП в WSSDocs с анализом данных и ИИ, унифицировал сопоставление
-            разделов по SOP001812. Снизил трудоёмкость и повысил точность проверок.
+            Автоматизировал проверки ОКП в WSSDocs с AI.
+            Отчеты о качестве препаратов проверяются на полноту и граматику.
+            Жесткие проверки на заполнение обязательных полей и ссылки на продукцию.
+            Софт проверки на граматику, нарушение авторского права и утечку чувствительных данных.
           </p>
           <ul class="chips chips--sm"><li>PIX</li><li>Python</li><li>LLM / AI</li><li>SQL</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: Контроль дебиторской задолженности. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card reveal">
           <div class="card__top">
             <span class="card__tag">Текстиль · 2025</span>
           </div>
           <h3>Контроль дебиторской задолженности</h3>
           <p>
-            Отчёт по дебиторке в 1С:ERP с переносом комментариев прошлого периода, подготовкой файла
+            Отчёт по дебиторке в 1С:ERP с переносом комментариев комиссии прошлого периода, подготовкой файла
             установленного формата и рассылкой согласованному списку получателей.
+          </p>
+          <p>
+            Готовый отчет по всем собранным данным о задолженностях
+            демонстрация динамики по отношению к предидущим проверкам.
           </p>
           <ul class="chips chips--sm"><li>PIX</li><li>1С:ERP</li><li>SQL</li><li>Excel</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: Реестры и акты отгрузки по заказам. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card reveal">
           <div class="card__top">
             <span class="card__tag">Ресейл · 2025</span>
@@ -285,9 +315,13 @@
             Отбор заказов в SAP ERP, очистка отменённых заявок, формирование актов и реестров,
             рассылка наблюдателям писем с документами.
           </p>
+          <p>
+            Полностью автоматизирован документооборот по совершенным сделкам.
+          </p>
           <ul class="chips chips--sm"><li>PIX</li><li>SAP ERP</li><li>Excel / VBA</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: Автоматизация актов сверок. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card reveal">
           <div class="card__top">
             <span class="card__tag">АПК · 2025</span>
@@ -295,12 +329,16 @@
           </div>
           <h3>Автоматизация актов сверок</h3>
           <p>
-            Формирование актов сверок по контрагентам из выборки, отправка через «Контур.Диадок»
+            Формирование актов сверок по контрагентам из выборки, рассылка контрагентам через «Контур.Диадок»
             и e-mail, уведомления и копии на сетевом диске.
+          </p>
+          <p>
+            Своевременное оповещение о задолженностях по всем доступным каналам связи.
           </p>
           <ul class="chips chips--sm"><li>PIX</li><li>1С</li><li>Диадок</li><li>REST API</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: CI/CD и библиотека скриптов для PIX Master. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card reveal">
           <div class="card__top">
             <span class="card__tag">Внутренний проект · 2025–2026</span>
@@ -308,25 +346,35 @@
           </div>
           <h3>CI/CD и библиотека скриптов для PIX Master</h3>
           <p>
-            Переиспользуемые сценарии и автообновление скриптов в мастер-роботах, автоматизация Git
-            на Python. Ускорил rollout изменений и снизил стоимость поддержки.
+            Переиспользуемые сценарии и автообновление скриптов в мастер-роботах.
+            Все общие переиспользуемые скрипты обновляются полностью автоматически во всех существующих процессах.
+          </p>
+          <p>
+            Разгрузка команды поддержки RPA проектов, сокращение расходов на поддержку процессов.
           </p>
           <ul class="chips chips--sm"><li>PIX</li><li>Python</li><li>Git</li><li>CI/CD</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: Telegram-ассистенты на LLM / RAG. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card reveal">
           <div class="card__top">
             <span class="card__tag">ИИ-ассистент · 2025–2026</span>
             <span class="card__badge card__badge--ai">LLM</span>
           </div>
-          <h3>Telegram-ассистенты на LLM / RAG</h3>
+          <h3>Telegram-ассистент</h3>
           <p>
-            Ассистенты для внутренних задач компании: ответы по базе знаний и выполнение типовых
-            операций через Telegram.
+            Ассистент по внутренним задачам компании:
+            Самостоятельно переводит документы по проектам в векторную базу
+            Подсвечивает риски и неточности.
+            Все ответы опираются исключительно на реальные данные и внутренюю документацию.
+          </p>
+          <p>
+            Разгрузка РП и аналитика (менеджера рисков).
           </p>
           <ul class="chips chips--sm"><li>LLM</li><li>RAG</li><li>Python</li></ul>
         </article>
 
+        <!-- ПРОЕКТ: Анализ дефектов стекла по микроснимкам. Изменяйте метки, название, описание и технологии в этой карточке. -->
         <article class="card card--wide reveal">
           <div class="card__top">
             <span class="card__tag">ML-пилот · 2025–2026</span>
@@ -334,63 +382,67 @@
           </div>
           <h3>Анализ дефектов стекла по микроснимкам</h3>
           <p>
-            Пилот на производстве: компьютерное зрение для поиска дефектов, веб-приложение на Python
-            и JavaScript, интеграции по API.
+            Пилот на производстве: компьютерное зрение для поиска и класификации дефектов.
+            Веб-приложение на Python и JavaScript, интеграции по API.
+          </p>
+          <p>
+            Обнаруживает микро дефекты стекла, класифицирует повреждение и формирует рапорт о браке.
           </p>
           <ul class="chips chips--sm"><li>Computer Vision</li><li>Python</li><li>JavaScript</li><li>API</li></ul>
         </article>
       </div>
 
-      <p class="projects__note reveal">
-        Здесь приведена выборка из проектов: в портфеле есть ещё внутренние инструменты,
-        интеграции и ИИ-пилоты. Кроме того, у меня много pet-проектов и пилотов —
-        о любом из них готов рассказать на собеседовании.
+      <!-- ПРИМЕЧАНИЕ: общий текст после карточек проектов. -->
+<p class="projects__note reveal">
+        Это выборка из проектов: в портфеле есть ещё внутренние инструменты,
+        интеграции и ИИ-пилоты. Pet-проекты и пилотоы.
       </p>
     </div>
   </section>
 
-  <!-- SKILLS -->
+  <!-- НАВЫКИ: заголовок и вводный абзац. Ниже в каждой группе skills__group заголовок h3 — категория, пункты li — навыки. Добавляйте или удаляйте целые li. -->
+<!-- SKILLS -->
   <section class="section section--alt" id="skills">
     <div class="wrap">
       <header class="section__head reveal">
         <span class="eyebrow"><span class="eyebrow__num">04 — </span>Навыки</span>
-        <h2>Стек и зоны ответственности</h2>
+        <h2>Зоны ответственности</h2>
         <p class="section__lead">
-          Основной стек — AI, C#, Python, SQL, PIX и RPA. Работаю на стыке RPA, интеграций и ИИ:
-          от анализа процесса и технического задания до запуска и поддержки.
+          Анализ процесса > техническое задание > разработка > запуск > поддержка.
         </p>
       </header>
 
       <div class="skills">
         <div class="skills__group reveal">
-          <h3>RPA и автоматизация</h3>
-          <ul class="chips"><li>PIX</li><li>PIX Master</li><li>Сценарии и роботы</li><li>Оркестрация</li><li>Продуктизация</li></ul>
+          <h3>RPA</h3>
+          <ul class="chips"><li>PIX</li><li>Sherpa</li><li>UiPath</li><li>Оркестраторы</li><li>Python (RPA Framework, BotCity, Sherpa Python Framework)</li></ul>
         </div>
         <div class="skills__group reveal">
           <h3>Языки</h3>
-          <ul class="chips"><li>Python</li><li>C#</li><li>SQL</li><li>JavaScript</li><li>VBA</li></ul>
+          <ul class="chips"><li>C#</li><li>Python</li><li>VBA</li><li>SQL</li></ul>
         </div>
         <div class="skills__group reveal">
           <h3>Интеграции</h3>
-          <ul class="chips"><li>REST API</li><li>1С:ERP</li><li>SAP ERP</li><li>WSSDocs</li><li>Контур.Диадок</li><li>E-mail</li><li>Сетевые хранилища</li></ul>
+          <ul class="chips"><li>REST API</li><li>1С:ERP</li><li>SAP ERP</li><li>Elma</li><li>Master UTM</li><li>WSSDocs</li><li>Контур.Диадок</li><li>E-mail</li><li>Сетевые хранилища</li></ul>
         </div>
         <div class="skills__group reveal">
-          <h3>Данные и ИИ</h3>
-          <ul class="chips"><li>LLM</li><li>RAG</li><li>Computer Vision</li><li>Excel</li></ul>
+          <h3>AI</h3>
+          <ul class="chips"><li>Agents</li><li>LLM</li><li>RAG</li><li>Code Mode</li><li>MCP</li><li>Function Calling</li><li>LangGraph</li><li>LangChain </li><li>Computer Vision</li></ul>
         </div>
         <div class="skills__group reveal">
           <h3>Инженерные практики</h3>
-          <ul class="chips"><li>Git</li><li>CI/CD</li><li>Тестирование</li><li>Логирование</li><li>Обработка ошибок</li></ul>
+          <ul class="chips"><li>Git</li><li>CI/CD</li><li>REFramework </li><li>Code Review</li><li>SOLID</li></ul>
         </div>
         <div class="skills__group reveal">
           <h3>Документация и коммуникация</h3>
-          <ul class="chips"><li>ТЗ</li><li>ПМИ</li><li>Руководства</li><li>Оценка трудозатрат</li><li>Пресейл</li><li>Демо заказчику</li></ul>
+          <ul class="chips"><li>ТЗ</li><li>ПМИ</li><li>Руководства</li><li>Оценка трудозатрат</li><li>Пресейл</li><li>Демо заказчику</li><li>Видео кейсы</li></ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EDUCATION -->
+  <!-- ОБРАЗОВАНИЕ: название раздела, заголовок, вступление; далее год выпуска, вуз, направление с кодом специальности и компетенции в li. -->
+<!-- EDUCATION -->
   <section class="section" id="education">
     <div class="wrap edu-layout">
       <header class="section__head reveal">
@@ -409,23 +461,28 @@
           <p>Информационные системы и технологии · 09.03.02</p>
         </div>
         <ul class="chips chips--sm">
-          <li>Информационные системы</li>
+          <li>Архитектура ИС</li>
+          <li>Алгоритмы и структуры данных</li>
           <li>Программирование</li>
           <li>Базы данных</li>
+          <li>Системный анализ</li>
+          <li>Компьютерные сети</li>
         </ul>
       </article>
+
     </div>
   </section>
 
-  <!-- CONTACT -->
+  <!-- КОНТАКТЫ ВНИЗУ: заголовок-приглашение и интересующие предложения. В ссылках ниже обновляйте и видимые подписи, и href; проверьте повторы контактов в начале файла. -->
+<!-- CONTACT -->
   <section class="section section--contact" id="contact">
     <div class="wrap">
       <div class="contact reveal">
         <div class="contact__main">
           <span class="eyebrow"><span class="eyebrow__num">06 — </span>Контакты</span>
-          <h2>Давайте обсудим вашу автоматизацию</h2>
+          <h2>Чем хочу заниматься</h2>
           <p class="contact__lead">
-            Открыт к предложениям: RPA-разработка, автоматизация процессов, интеграции и ИИ-решения.
+            Открыт к предложениям: RPA-разработка, AI-интеграция, аналитика внутренних процессов.
           </p>
 
           <div class="contact__actions">
@@ -439,20 +496,22 @@
               +7 977 340-45-63
             </a>
             <span class="contact__dot" aria-hidden="true">·</span>
-            <button class="copy" id="copyMail" type="button" data-mail="stepan.zl@yandex.ru">
+            <!-- КОПИРОВАНИЕ ПОЧТЫ: data-mail задаёт копируемый адрес — обновите при смене почты. Резервный адрес и тексты уведомлений «Скопировано» находятся в assets/app.js. -->
+<button class="copy" id="copyMail" type="button" data-mail="stepan.zl@yandex.ru">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6a2 2 0 0 0-2 2v9.5A2.5 2.5 0 0 0 6.5 17"/></svg>
               <span>Скопировать e-mail</span>
             </button>
           </div>
         </div>
 
-        <aside class="contact__aside" aria-label="Чем могу помочь">
+        <!-- ЧТО БЕРУ В РАБОТУ: заголовок и перечень предлагаемых услуг; каждый li — отдельный пункт. -->
+<aside class="contact__aside" aria-label="Чем могу помочь">
           <p class="contact__aside-title">Что беру в работу</p>
           <ul class="contact__list">
-            <li>RPA-разработка на PIX</li>
+            <li>RPA-разработка</li>
+            <li>AI-Интеграция</li>
             <li>Интеграции: 1С, SAP, REST API</li>
-            <li>ИИ-решения: LLM, RAG, CV</li>
-            <li>Документация и запуск в прод</li>
+
           </ul>
         </aside>
       </div>
@@ -461,6 +520,7 @@
 
 </main>
 
+<!-- ПОДВАЛ: год, имя и подпись ссылки «Наверх». -->
 <footer class="footer">
   <div class="wrap footer__inner">
     <p>© 2026 Степан Залеский</p>
